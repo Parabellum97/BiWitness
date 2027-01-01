@@ -1,5 +1,7 @@
 # BiWitness · 双 ASR 互校 + 分歧仲裁的视频转写
 
+[![ci](https://github.com/Parabellum97/BiWitness/actions/workflows/ci.yml/badge.svg)](https://github.com/Parabellum97/BiWitness/actions/workflows/ci.yml)
+
 > Two independent ASR transcripts, cross-checked block by block. An LLM only arbitrates the places where they disagree — never rewrites the text.
 >
 > English: [README.en.md](README.en.md)

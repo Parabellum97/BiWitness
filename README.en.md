@@ -1,5 +1,7 @@
 # BiWitness · two ASR transcripts cross-checked, an LLM only arbitrates the disagreements
 
+[![ci](https://github.com/Parabellum97/BiWitness/actions/workflows/ci.yml/badge.svg)](https://github.com/Parabellum97/BiWitness/actions/workflows/ci.yml)
+
 [中文版 README](README.md)
 
 Turn a Bilibili talk into **one trustworthy Chinese transcript plus a structured summary**.
