@@ -1,0 +1,24 @@
+{
+  "models": {
+    "qwen3_asr": "models/qwen3-asr-1.7b",
+    "cohere_transcribe": "models/cohere-transcribe-2"
+  },
+  "pythons": {
+    "main": ".venv/Scripts/python.exe",
+    "qwen": ".venv-gpu/Scripts/python.exe",
+    "cohere": ".venv-cohere/Scripts/python.exe"
+  },
+  "ffmpeg": "tools/ffmpeg/ffmpeg.exe",
+  "llm": {
+    "providers": [
+      {
+        "name": "my-gateway",
+        "base_url": "https://api.openai.com/v1",
+        "api_key": "sk-替换成你自己的key",
+        "model": "gpt-4o-mini"
+      }
+    ],
+    "domain": "机器学习与大模型技术",
+    "timeout_sec": 180
+  }
+}

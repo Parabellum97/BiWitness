@@ -1,0 +1,15 @@
+# 统一按内容判断文本/二进制，避免 Windows 下换行符把 diff 弄脏
+* text=auto
+
+# 批处理/PowerShell 脚本保持 CRLF，否则 Windows 上可能双击运行失败
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# 二进制素材
+*.wav binary
+*.m4a binary
+*.mp4 binary
+*.gguf binary
+*.safetensors binary
+*.zip binary

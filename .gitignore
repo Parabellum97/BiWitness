@@ -1,0 +1,49 @@
+# ---------- 本地配置（含密钥），不要提交 ----------
+config.json
+.env
+.env.*
+
+# ---------- Python 环境（体积大、平台相关，按 docs/setup.md 自建） ----------
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+
+# ---------- 模型权重（几 GB，用 scripts/fetch_models.py 自行下载） ----------
+models/
+meta/
+*.gguf
+*.safetensors
+*.pt
+*.bin
+*.onnx
+
+# ---------- 运行产物与缓存 ----------
+cache/
+work/
+out/
+output/
+*.log
+urls.txt
+
+# ---------- 音视频素材与打包工具（体积大、有版权） ----------
+samples/
+tools/
+media/
+*.wav
+*.m4a
+*.mp4
+*.mkv
+*.zip
+
+# ---------- 测试 / 工具缓存 ----------
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.tmp
+
+# ---------- 编辑器 / 系统 ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+# Qwen3-ASR 环境（需要可用的 CUDA torch，见 docs/setup.md）
+# Python 3.10+，实测 3.13.11 + torch 2.13.0+cu130
+transformers==4.57.6
+qwen-asr==0.0.6

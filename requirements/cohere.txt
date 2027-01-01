@@ -1,0 +1,3 @@
+# Cohere Transcribe 2 环境（需要可用的 CUDA torch，见 docs/setup.md）
+# 与 qwen.txt 的 transformers 版本互斥，必须独立环境
+transformers>=5.27,<6

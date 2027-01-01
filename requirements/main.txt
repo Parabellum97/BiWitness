@@ -1,0 +1,9 @@
+# 主环境（编排 / 下载 / 仲裁 / 总结），不依赖 torch
+# Python 3.10+
+yt-dlp>=2026.1.0
+requests>=2.31
+numpy>=1.26
+# 仅用于 scripts/fetch_models.py 拉权重；也可以改用 modelscope，见 docs/setup.md
+huggingface_hub>=0.24
+# 只在搭环境时用一次：拿到 ffmpeg 二进制复制到 tools/ffmpeg/
+imageio-ffmpeg>=0.5
